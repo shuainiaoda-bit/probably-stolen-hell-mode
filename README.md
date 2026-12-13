@@ -1,12 +1,12 @@
 # 这就是地狱吗？
 
-《深空当铺：可能是偷的》地狱模式。同一个安装包适用于 Steam 默认公开版 Build 26525552（0.46D）和 `open_beta` Build 26772488（1.0.0.16）。
+《深空当铺：可能是偷的》地狱模式 0.2.8，适配 Junker 更新（1.0.1.5 / Build 27316719）。
 
 把 `ProbablyStolenHellMode` 文件夹放进游戏的 `Mods` 文件夹，在主菜单启用并重启。七项新增特质位于原版开局特质页第一排左侧，可用于所有难度。选完特质后照常选择难度。
 
 ### 手动安装
 
-1. 在 [GitHub Releases](https://github.com/shuainiaoda-bit/probably-stolen-hell-mode/releases/latest) 下载 `ProbablyStolenHellMode-0.2.7.zip`。
+1. 在 [GitHub Releases](https://github.com/shuainiaoda-bit/probably-stolen-hell-mode/releases/latest) 下载 `ProbablyStolenHellMode-0.2.8.zip`。
 2. 解压后将 `ProbablyStolenHellMode` 文件夹放入游戏的 `Mods`，确认 `manifest.xml` 位于该文件夹内。
 3. 在游戏主菜单的 Mod 管理中启用，重启游戏并开始新存档。
 
